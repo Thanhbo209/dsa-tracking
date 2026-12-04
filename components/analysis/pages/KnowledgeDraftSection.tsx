@@ -400,18 +400,18 @@ export function KnowledgeDraftSection({
           {/* Complexity Chips */}
           <div className="flex flex-wrap items-center gap-2 text-xs">
             {userApproachDraft.approach.timeComplexity && (
-              <div className="flex items-center gap-1.5 border border-[#4a4a4a] bg-[#2a2a2a] px-4 py-3 text-white">
+              <div className="flex text-xl items-center gap-1.5 border border-[#38bdf8] bg-[#38bdf8]/30 px-4 py-3 text-white">
                 <Clock className="size-4 text-sky-400" />
-                <span className="text-zinc-300">Time:</span>
+                <span>Time:</span>
                 <span className="font-semibold text-white">
                   {userApproachDraft.approach.timeComplexity}
                 </span>
               </div>
             )}
             {userApproachDraft.approach.spaceComplexity && (
-              <div className="flex items-center gap-1.5 border border-[#4a4a4a] bg-[#2a2a2a] px-4 py-3 text-white">
-                <HardDrive className="size-4 text-purple-400" />
-                <span className="text-zinc-300">Space:</span>
+              <div className="flex text-xl items-center gap-1.5 border border-[#ff3f59] bg-[#ff3f59]/40 px-4 py-3 text-white">
+                <HardDrive className="size-4 text-[#ff3f59]" />
+                <span>Space:</span>
                 <span className="font-semibold text-white">
                   {userApproachDraft.approach.spaceComplexity}
                 </span>
@@ -421,7 +421,7 @@ export function KnowledgeDraftSection({
 
           {/* Core Idea Card */}
           {userApproachDraft.approach.coreIdea && (
-            <div className=" border border-amber-200 bg-amber-200/10 p-5 text-white shadow-2xs">
+            <div className=" border border-amber-200 bg-card p-5 text-white shadow-2xs">
               <div className="flex items-center gap-2.5 text-base sm:text-lg font-bold text-amber-200">
                 <Lightbulb className="size-5 text-amber-200 shrink-0" />
                 <span>Core Idea</span>
@@ -437,7 +437,7 @@ export function KnowledgeDraftSection({
             userApproachDraft.approach.whenToUse) && (
             <div className="grid gap-4 sm:grid-cols-2 text-sm">
               {userApproachDraft.approach.whyItWorks && (
-                <div className="border border-sky-200 bg-sky-200/10 p-5 text-white shadow-2xs">
+                <div className="border border-sky-200  bg-card p-5 text-white shadow-2xs">
                   <div className="flex items-center gap-2.5 text-base font-bold  mb-2.5">
                     <Compass className="size-5 text-sky-200 shrink-0" />
                     <span className="text-sky-200">
@@ -450,7 +450,7 @@ export function KnowledgeDraftSection({
                 </div>
               )}
               {userApproachDraft.approach.whenToUse && (
-                <div className="border border-purple-200 bg-purple-200/10 p-5 text-white shadow-2xs">
+                <div className="border border-purple-200  bg-card p-5 text-white shadow-2xs">
                   <div className="flex items-center gap-2.5 text-base font-bold text-zinc-100 mb-2.5">
                     <Compass className="size-5 text-purple-200 shrink-0" />
                     <span className="text-purple-200">When To Use</span>
@@ -610,7 +610,7 @@ export function KnowledgeDraftSection({
           {/* Complexity Chips */}
           <div className="flex flex-wrap items-center gap-2 text-xs">
             {aiRecommendationDraft.approach.timeComplexity && (
-              <div className="flex items-center gap-1.5 border border-[#4a4a4a] bg-[#1e1e1e] px-4 py-3 text-white">
+              <div className="flex text-xl items-center gap-1.5 border border-[#38bdf8] bg-[#38bdf8]/30 px-4 py-3 text-white">
                 <Clock className="size-4 text-sky-400" />
                 <span className="text-zinc-300">Time:</span>
                 <span className="font-mono font-semibold text-white">
@@ -619,7 +619,7 @@ export function KnowledgeDraftSection({
               </div>
             )}
             {aiRecommendationDraft.approach.spaceComplexity && (
-              <div className="flex items-center gap-1.5 border border-[#4a4a4a] bg-[#1e1e1e] px-4 py-3 text-white">
+              <div className="flex text-xl items-center gap-1.5 border border-[#ff3f59] bg-[#ff3f59]/40 px-4 py-3 text-white">
                 <HardDrive className="size-4 text-purple-400" />
                 <span className="text-zinc-300">Space:</span>
                 <span className="font-mono font-semibold text-white">
@@ -631,7 +631,7 @@ export function KnowledgeDraftSection({
 
           {/* Core Idea Card */}
           {aiRecommendationDraft.approach.coreIdea && (
-            <div className="border border-amber-200 bg-amber-200/10 p-5 text-white shadow-2xs">
+            <div className="border border-amber-200 bg-card p-5 text-white shadow-2xs">
               <div className="flex items-center gap-2.5 text-base sm:text-lg font-bold text-amber-200">
                 <Lightbulb className="size-5 text-amber-200 shrink-0" />
                 <span>Core Idea</span>
@@ -647,7 +647,7 @@ export function KnowledgeDraftSection({
             aiRecommendationDraft.approach.whenToUse) && (
             <div className="grid gap-4 sm:grid-cols-2 text-sm">
               {aiRecommendationDraft.approach.whyItWorks && (
-                <div className="border border-sky-200  bg-sky-200/10 p-5 text-sky-200 shadow-2xs">
+                <div className="border border-sky-200  bg-card p-5 text-sky-200 shadow-2xs">
                   <div className="flex items-center gap-2.5 text-base font-bold mb-2.5">
                     <Compass className="size-5 text-sky-200 shrink-0" />
                     <span>Why It Works</span>
@@ -658,7 +658,7 @@ export function KnowledgeDraftSection({
                 </div>
               )}
               {aiRecommendationDraft.approach.whenToUse && (
-                <div className="border border-purple-200 bg-purple-200/10 p-5 text-purple-200 shadow-2xs">
+                <div className="border border-purple-200 bg-card p-5 text-purple-200 shadow-2xs">
                   <div className="flex items-center gap-2.5 text-base font-bold text-zinc-100 mb-2.5">
                     <Compass className="size-5 text-purple-200 shrink-0" />
                     <span>When To Use</span>

@@ -65,13 +65,13 @@ export function AiReviewSection({ review, modelName }: AiReviewSectionProps) {
       {/* Complexity Breakdown (Time & Space) */}
       <div className="grid gap-5 md:grid-cols-2">
         {/* Time Complexity */}
-        <div className=" border border-[#38bdf8] bg-[#38bdf8]/10 p-5 text-white shadow-2xs">
+        <div className=" border border-[#38bdf8] bg-card p-5 text-white shadow-2xs">
           <div className="flex items-center justify-between gap-2 border-b border-border pb-3">
-            <div className="flex items-center gap-2 text-base font-semibold text-white">
-              <Clock className="size-4.5 text-[#38bdf8]" />
+            <div className="flex items-center gap-2 text-base font-semibold text-[#38bdf8]">
+              <Clock className="size-4.5 " />
               <span>Time Complexity</span>
             </div>
-            <span className="rounded bg-[#262626] border border-[#4a4a4a] px-2.5 py-0.5 font-mono text-sm sm:text-base text-white0">
+            <span className="rounded bg-[#38bdf8]/20 border border-[#38bdf8] px-2.5 py-0.5 font-mono text-sm sm:text-base text-white">
               {review.timeComplexity.value}
             </span>
           </div>
@@ -98,13 +98,13 @@ export function AiReviewSection({ review, modelName }: AiReviewSectionProps) {
         </div>
 
         {/* Space Complexity */}
-        <div className="border border-[#ff25e2] bg-[#ff25e2]/10 p-5 text-white shadow-2xs">
+        <div className="border border-[#ff3f59] bg-card p-5 text-white shadow-2xs">
           <div className="flex items-center justify-between gap-2 border-b border-[#4a4a4a] pb-3">
-            <div className="flex items-center gap-2 text-base font-semibold text-zinc-100">
-              <HardDrive className="size-4.5 text-[#ff25e2]" />
+            <div className="flex items-center gap-2 text-base font-semibold  text-[#ff3f59]">
+              <HardDrive className="size-4.5" />
               <span>Space Complexity</span>
             </div>
-            <span className="rounded bg-[#262626] border border-[#4a4a4a] px-2.5 py-0.5 text-sm sm:text-base text-white">
+            <span className="rounded bg-[#ff3f59]/40 border border-[#ff3f59] px-2.5 py-0.5 text-sm sm:text-base text-white">
               {review.spaceComplexity.value}
             </span>
           </div>
@@ -134,7 +134,7 @@ export function AiReviewSection({ review, modelName }: AiReviewSectionProps) {
       {/* Diagnostics: Strengths & Mistakes */}
       <div className="grid gap-5 md:grid-cols-2">
         {/* Strengths */}
-        <div className="border border-green-400 bg-green-400/10 p-5 text-white shadow-2xs">
+        <div className="border border-green-400 bg-card p-5 text-white shadow-2xs">
           <div className="flex items-center gap-2 text-base font-semibold text-zinc-100 mb-3">
             <Zap className="size-4.5 text-green-400" />
             <span>Strengths</span>
@@ -153,7 +153,7 @@ export function AiReviewSection({ review, modelName }: AiReviewSectionProps) {
         </div>
 
         {/* Mistakes / Inefficiencies */}
-        <div className="border border-amber-400 bg-amber-400/10 p-5 text-white shadow-2xs">
+        <div className="border border-amber-400 bg-card p-5 text-white shadow-2xs">
           <div className="flex items-center gap-2 text-base font-semibold text-zinc-100 mb-3">
             <AlertTriangle className="size-4.5 text-amber-400" />
             <span>Mistakes & Inefficiencies</span>
@@ -175,7 +175,7 @@ export function AiReviewSection({ review, modelName }: AiReviewSectionProps) {
       {/* Detailed Gaps & Missed Edge Cases */}
       <div className="grid gap-5 md:grid-cols-2">
         {/* Missed Edge Cases */}
-        <div className="border border-[#4a4a4a] bg-card p-5 text-white shadow-2xs">
+        <div className="border border-[#4a4a4a]  p-5 text-white shadow-2xs">
           <div className="flex items-center gap-2 text-base font-semibold text-white mb-3">
             <Target className="size-4.5 text-[#38bdf8]" />
             <span>Missed Edge Cases</span>
@@ -196,7 +196,7 @@ export function AiReviewSection({ review, modelName }: AiReviewSectionProps) {
         </div>
 
         {/* Concept Gaps */}
-        <div className="border border-[#4a4a4a] bg-card p-5 text-white shadow-2xs">
+        <div className="border border-[#4a4a4a]  p-5 text-white shadow-2xs">
           <div className="flex items-center gap-2 text-base font-semibold text-white mb-3">
             <FileCode2 className="size-4.5 text-[#38bdf8]" />
             <span>Concept Gaps</span>
